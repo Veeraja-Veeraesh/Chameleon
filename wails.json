@@ -1,0 +1,41 @@
+{
+  "$schema": "https://wails.io/schemas/config.v2.json",
+  "name": "Chameleon",
+  "wailsjsdir": "./frontend/src/lib",
+  "outputfilename": "Chameleon",
+  "frontend:install": "npm install",
+  "frontend:build": "npm run build",
+  "frontend:dev:watcher": "npm run dev",
+  "frontend:dev:serverUrl": "auto",
+  "author": {
+    "name": "Veeraja-Veeraesh",
+    "email": "veeraja.v@gmail.com"
+  },
+  "info": {
+    "productName": "ResumeAI",
+    "productVersion": "1.0.0",
+    "copyright": "Copyright © 2025",
+    "comments": "AI-Powered LaTeX Resume Builder"
+  },
+  "nsisType": "multiple",
+  "obfuscated": false,
+  "runNonNativeBuildHooks": false,
+  "assetServer": {
+    "assets": {}
+  },
+  "onDomReady": false,
+  "windowStartState": "maximised",
+  "alwaysOnTop": false,
+  "resizable": true,
+  "frameless": false,
+  "minWidth": 1024,
+  "minHeight": 768,
+  "hideWindowOnClose": false,
+  "disableResize": false,
+  "fullscreen": false,
+  "width": 1400,
+  "height": 900,
+  "backgroundColor": "#0F172A",
+  "webSecurity": false,
+  "devServer": "127.0.0.1:5173"
+}
